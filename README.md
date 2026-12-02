@@ -89,7 +89,7 @@ traced indirect light), no popping objects, the intro movie playing as it should
 
    Edit `victory.toml` and set `[paths].game_dir` to your game folder (the folder that
    holds `game_scarlett_master.exe`); steps 3 and 4 read the game's shaders from there.
-   Everything the runtime writes goes to `%LOCALAPPDATA%\revictory` unless you set
+   Everything the runtime writes goes to `%LOCALAPPDATA%\victORY` unless you set
    `cache_dir` or `data_dir` (keep them **outside** this folder).
 
 2. **Build** (several minutes the first time, two or three after):
@@ -162,7 +162,7 @@ the game was set to last.
 | Option | What it does |
 |---|---|
 | `-Exe <path>` | The game's executable (needed to play) |
-| `-Log` | Writes the log to `%LOCALAPPDATA%\revictory\logs\play-<time>….log` |
+| `-Log` | Writes the log to `%LOCALAPPDATA%\victORY\logs\play-<time>….log` |
 | `-Safe` | Without the newer, faster ways: the first thing to try when something is wrong |
 | `-NoSoftPages` | The 2026-11-27 11:55 streaming path instead of the software page table ([Streaming](#streaming)) |
 | `-NoFast`, `-NoStream` | Leave out the renderer switches or the raised streaming limits |
@@ -238,7 +238,7 @@ code is compared first; one that differs is shown as unavailable. God mode refil
 health, so a hit that kills at once still kills. Armour and infinite ammo are not
 offered. *No cheat has been confirmed to work in a logged run yet (2026-11-28).*
 
-Menu choices are saved in `%LOCALAPPDATA%\revictory\overlay.txt`.
+Menu choices are saved in `%LOCALAPPDATA%\victORY\overlay.txt`.
 
 ## AMD FSR upscaling and frame generation
 
@@ -254,7 +254,7 @@ can also make a frame between each two of the game's (frame generation).
 - `amd_fidelityfx_framegeneration_dx12.dll` (frame generation)
 
 `play.ps1` uses that folder by itself, and `victory.exe` has copies in it, which the
-launcher writes to `%LOCALAPPDATA%\revictory\fidelityfx-2.4.0`. To use others, name
+launcher writes to `%LOCALAPPDATA%\victORY\fidelityfx-2.4.0`. To use others, name
 their folder with `VICTORY_FIDELITYFX_DIR` or `fidelityfx_dir` in `victory.toml` (either
 one wins), or put them into a `fidelityfx` folder next to `victory.exe`. The portable
 scripts set the folder in `victory-settings.cmd`.
@@ -288,7 +288,7 @@ started with the PC upscaler:
 
 What the menu saves applies to the next start unless the script names something else
 (`-Fsr3`, `-Fsr4K`). To go back to the game's own upscaler, choose it in the launcher or
-delete the `fsr_` lines in `%LOCALAPPDATA%\revictory\overlay.txt`. The live FSR version
+delete the `fsr_` lines in `%LOCALAPPDATA%\victORY\overlay.txt`. The live FSR version
 and cap are new (2026-11-29) and little tested.
 
 **Graphics memory:** about 0.65 GB more was measured with `quality` and frame generation.
@@ -367,11 +367,11 @@ trace (`VICTORY_AMBIENT`, `VICTORY_REFLECT_STANDIN`):
 
 | What | Where |
 |---|---|
-| Run logs (`-Log`) | `%LOCALAPPDATA%\revictory\logs\play-*.log` |
-| The runtime's crash records | `%LOCALAPPDATA%\revictory\data\<title id>\crashes.log` |
-| The runtime's minidumps (every thread; on a crash, and after 20 s without a frame: `VICTORY_HANG_DUMP`, `VICTORY_DUMP=0\|full`) | `%LOCALAPPDATA%\revictory\data\<title id>\dumps\` |
-| Menu settings | `%LOCALAPPDATA%\revictory\overlay.txt` |
-| Shader and pipeline caches | `cache_dir` in `victory.toml` (default `%LOCALAPPDATA%\revictory\cache`) |
+| Run logs (`-Log`) | `%LOCALAPPDATA%\victORY\logs\play-*.log` |
+| The runtime's crash records | `%LOCALAPPDATA%\victORY\data\<title id>\crashes.log` |
+| The runtime's minidumps (every thread; on a crash, and after 20 s without a frame: `VICTORY_HANG_DUMP`, `VICTORY_DUMP=0\|full`) | `%LOCALAPPDATA%\victORY\data\<title id>\dumps\` |
+| Menu settings | `%LOCALAPPDATA%\victORY\overlay.txt` |
+| Shader and pipeline caches | `cache_dir` in `victory.toml` (default `%LOCALAPPDATA%\victORY\cache`) |
 
 **Something is wrong:**
 
@@ -398,7 +398,7 @@ other way round.
 This found the car-lamp flicker and the black walls.
 
 **Frame recordings** (diag builds), for what shows for a frame only: `F11` starts one and
-`F11` again ends it. It is written to `%LOCALAPPDATA%\revictory\captures` with each frame's
+`F11` again ends it. It is written to `%LOCALAPPDATA%\victORY\captures` with each frame's
 picture, what ran in it and what happened meanwhile. `VICTORY_REC_GB` sets how much memory
 it may hold (4).
 
