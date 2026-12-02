@@ -1,6 +1,6 @@
-# ReVIctory
+# victORY
 
-A fork of [VIctory](https://github.com/Marvisak/VIctory), a compatibility layer that
+A fork of [victORY](https://github.com/Marvisak/VIctory), a compatibility layer that
 runs an Xbox Series title natively on Windows from files you supply yourself. This
 fork targets AMD RDNA 4 (Radeon RX 9070 XT) and aims for a **steady 30 fps** first,
 then for higher frame rates and a correct picture.
@@ -82,8 +82,8 @@ traced indirect light), no popping objects, the intro movie playing as it should
 1. **Get the code.**
 
    ```powershell
-   git clone https://github.com/ReTerryDavis/ReVIctory
-   cd ReVIctory
+   git clone https://github.com/owenlayla152-droid/victORY-main
+   cd victORY
    copy victory.example.toml victory.toml
    ```
 
@@ -145,11 +145,11 @@ explained at the bottom; `Enter` plays, `Esc` closes.
 | **Safe settings**, **Defaults** | The first thing to try when something is wrong; everything as recommended |
 | **Translate**, **Warm used**, **Warm all** | Shaders and pipelines ahead of time, in a window of their own. **Translate and warm before playing** does the first two before every start |
 | **More** | Any other setting, `VICTORY_NAME=value` with `;` between several. These win over the rest |
-| **Logs** | Opens `%LOCALAPPDATA%\revictory\logs`. What the game's process printed is in `launcher-output.txt` there |
+| **Logs** | Opens `%LOCALAPPDATA%\victORY\logs`. What the game's process printed is in `launcher-output.txt` there |
 
 The window hides while the game runs and comes back with its exit code. The FSR profile
 and version, frame generation and the cap are shared with the menu in the game (`F1`);
-the rest is kept in `%LOCALAPPDATA%\revictory\launcher.txt`. All other commands
+the rest is kept in `%LOCALAPPDATA%\victORY\launcher.txt`. All other commands
 (`victory run`, `shaders`, `warm`, ...) work as before. Settings left over in the
 environment are not passed on, as with the script.
 
